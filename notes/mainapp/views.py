@@ -2,11 +2,11 @@ from django.shortcuts import render
 
 
 def registration_page(request):
-    render(request, 'registration.html')
+    return render(request, 'base.html')
 
 
 def login_page(request):
-    render(request, 'login.html')
+    return render(request, 'login.html')
 
 
 def logout_function(request):
@@ -14,8 +14,8 @@ def logout_function(request):
 
 
 def notes_page(request):
-    render(request, 'notes.html')
+    return render(request, 'notes.html')
 
 
 def addnotes_page(request):
-    render(request, 'addnote.html')
+    return render(request, 'addnote.html')
