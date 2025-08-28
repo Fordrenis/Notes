@@ -2,7 +2,7 @@ from django.shortcuts import render
 
 
 def registration_page(request):
-    return render(request, 'base.html')
+    return render(request, 'registration.html')
 
 
 def login_page(request):

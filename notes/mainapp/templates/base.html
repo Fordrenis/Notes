@@ -5,76 +5,109 @@
     <title>{% block title %} {% endblock %}</title>
     <style>
         .diva {
-            float: left;
-            margin-left: 12%
+            float: right;
         }
 
         .giant-div {
-            margin-left: 10%;
+            float: right;
+            margin-left: 8%;
             height: 90px;
-            width: 80%;
+            width: 30%;
         }
 
         div {
             float: left;
         }
 
-        @import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@500&display=swap");
-        *,
-        *::before,
-        *::after {
-          margin: 0;
-          padding: 0;
-          box-sizing: border-box;
+        .link {
+            display: inline-block;
+            vertical-align: top;
+            width: 150px;
+            height: 34px;
+            line-height: 36px;
+            text-transform: uppercase;
+            text-decoration: none;
+            color: #fff;
+            letter-spacing: 0.1em;
+            text-align: center;
+            font-size: 0.8rem;
+            margin: 10px;
+            position: relative;
+            text-decoration:none;
         }
-        .main {
-          width: 15%;
-          height: 70px;
-          font-weight: bold;
-          font-size: 20px;
-          font-family: "Josefin Sans", sans-serif;
-          background-color: #fdcb6e;
-          cursor: pointer;
-          box-shadow: 5px 5px 0 0;
-          transition: 0.3s;
-          display: flex;
-          justify-content: center;
-          align-items: center;
-          min-height: 20px;
-          margin-left: 5%
+        .link-2 {
+            display: inline-block;
+            vertical-align: top;
+            width: 240px;
+            height: 34px;
+            line-height: 36px;
+            text-transform: uppercase;
+            text-decoration: none;
+            color: #fff;
+            letter-spacing: 0.1em;
+            text-align: center;
+            font-size: 1.1rem;
+            margin: 10px;
+            position: relative;
+            text-decoration:none;
         }
-        a {
-          position: absolute;
-          text-decoration: none;
-          color: #000;
-          z-index: 1000;
+
+        .opacity{
+            border: 2px solid #fff;
+            border-radius: 4px;
+            overflow: hidden;
         }
-        .main::after {
-          content: "";
-          top: 0;
-          left: 0;
-          width: 100%;
-          height: 70px;
-          background: linear-gradient(to right, #ff7675, #e84393);
-          opacity: 0;
-          transition: 0.3s;
+
+        .opacity {
+            -webkit-transition: background-color 0.3s linear, color 0.3s linear;
+            transition: background-color 0.3s linear, color 0.3s linear;
+            background: rgba(255, 255, 255, 0);
         }
-        .main:hover {
-          box-shadow: -5px -5px 0 0;
-          transform: scale(0.9);
+        .opacity:hover {
+            color: #124a58;
+            background: rgba(255, 255, 255, 0.9);
         }
-        .main:hover::after {
-          opacity: 1;
+
+        .underline {
+            border: 2px solid transparent;
         }
+        .underline:after {
+            width: 0%;
+            height: 2px;
+            display: block;
+            background-color: #fff;
+            content: " ";
+            position: absolute;
+            top: 34px;
+            left: 50%;
+            -webkit-transition: left 0.2s cubic-bezier(0.215, 0.61, 0.355, 1), width 0.2s cubic-bezier(0.215, 0.61, 0.355, 1);
+            transition: left 0.2s cubic-bezier(0.215, 0.61, 0.355, 1), width 0.2s cubic-bezier(0.215, 0.61, 0.355, 1);
+        }
+        .underline:hover:after {
+            width: 100%;
+            height: 2px;
+            display: block;
+            background-color: #fff;
+            content: " ";
+            position: absolute;
+            top: 34px;
+            left: 0;
+        }
+        body {
+            background-color: #87cefa;
+        }
+
     </style>
 </head>
 <body>
     <div class="giant-div">
-        <div class="main"><a href="#">Регистрация</a></div>
-        <div class="main"><a href="#">Логин</a></div>
-        <div class="main"><a href="#">Выйти</a></div>
-        <div class="main"><a href="#">Добавить заметку</a></div>
-        <div class="main"><a href="#">Посмотреть заметки</a></div>
+        <div class="diva"><a class='link opacity' href="reg">Регистрация</a></div>
+        <div class="diva"><a class='link opacity' href="login">Логин</a></div>
+        <div class="diva"><a class='link opacity' href="logout">Выйти</a></div>
+    </div>
+    <div class="giant-div">
+        <div class="diva"><a class='link-2 underline' href="add_note">Добавить заметку</a></div>
+        <div class="diva"><a class='link-2 underline' href="notes">Посмотреть заметки</a></div>
     </div>
 
     {% block content %}
