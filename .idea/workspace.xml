@@ -5,12 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="bfa3c179-99ca-481c-89af-6fab7fa94e25" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/notes/mainapp/templates/login.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notes/mainapp/migrations/0001_initial.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/notes/mainapp/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/notes/mainapp/models.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/notes/mainapp/templates/base.html" beforeDir="false" afterPath="$PROJECT_DIR$/notes/mainapp/templates/base.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/notes/mainapp/templates/registration.html" beforeDir="false" afterPath="$PROJECT_DIR$/notes/mainapp/templates/registration.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/notes/mainapp/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/notes/mainapp/views.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/notes/notes/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/notes/notes/settings.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -32,18 +31,21 @@
   &quot;associatedIndex&quot;: 3
 }</component>
   <component name="ProjectId" id="31sQAmueEfFKotMkYKZZfJWyx43" />
-  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_ADD_EXTERNAL_FILES": "true",
+    "DefaultHtmlFileTemplate": "HTML File",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\andre\PycharmProjects\pythonProject2\notes\mainapp\templates" />
@@ -106,14 +108,24 @@
       <option name="project" value="LOCAL" />
       <updated>1756378738009</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="настроил html шаблоны, написал модели для базы данных">
+      <option name="closed" value="true" />
+      <created>1756388855990</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1756388855990</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
     <MESSAGE value="создал приложение" />
     <MESSAGE value="настроил settings.py, создал urls.py, templates" />
     <MESSAGE value="настроил представления" />
     <MESSAGE value="сделал простенький base.html, чуть изменил настройки." />
-    <option name="LAST_COMMIT_MESSAGE" value="сделал простенький base.html, чуть изменил настройки." />
+    <MESSAGE value="настроил html шаблоны, написал модели для базы данных" />
+    <option name="LAST_COMMIT_MESSAGE" value="настроил html шаблоны, написал модели для базы данных" />
   </component>
 </project>
