@@ -1,5 +1,5 @@
 from django.shortcuts import render, HttpResponse, HttpResponseRedirect
-from django.contrib.auth import authenticate, login
+from django.contrib.auth import authenticate, login, logout
 from . import models
 
 
@@ -43,12 +43,19 @@ def login_page(request):
 
 
 def logout_function(request):
-    pass
+    logout(request)
+    return HttpResponseRedirect("notes/")
 
 
 def notes_page(request):
-    return render(request, 'notes.html')
+    if request.user.is_authenticated:
+        return render(request, 'notes.html')
+    else:
+        pass
 
 
 def addnotes_page(request):
-    return render(request, 'addnote.html')
+    if request.user.is_authenticated:
+        return render(request, 'addnote.html')
+    else:
+        pass
