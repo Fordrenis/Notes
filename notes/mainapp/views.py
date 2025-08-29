@@ -9,8 +9,8 @@ def registration_page(request):
         username = data.get('username')
         email = data.get("email")
         first_name = data.get("first_name")
-        second_name = data.get("second_name")
-        password1, password2 = data.get("password"), data.get("password2")
+        second_name = data.get("last_name")
+        password1, password2 = data.get("password1"), data.get("password2")
         if username is None:
             return HttpResponse("<h3>Введите имя пользователя</h3>")
         elif email is None:
@@ -29,6 +29,16 @@ def registration_page(request):
 
 
 def login_page(request):
+    if request.method == 'POST':
+        data = request.POST
+        try:
+            user = authenticate(request, username=data['username'], password=data['password'])
+            if user is None:
+                return HttpResponse("<h3>Пользователь с таким логином и паролем не найден</h3>")
+            login(request, user)
+            return HttpResponseRedirect('notes/')
+        except KeyError:
+            return HttpResponse("<h3>Заполните все поля</h3>")
     return render(request, 'login.html')
 
 
