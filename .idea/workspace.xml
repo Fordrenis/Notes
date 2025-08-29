@@ -5,11 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="bfa3c179-99ca-481c-89af-6fab7fa94e25" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/notes/mainapp/migrations/0001_initial.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notes/mainapp/migrations/0002_alter_user_email_alter_user_first_name_and_more.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/notes/mainapp/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/notes/mainapp/models.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/notes/mainapp/templates/registration.html" beforeDir="false" afterPath="$PROJECT_DIR$/notes/mainapp/templates/registration.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/notes/notes/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/notes/notes/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/notes/mainapp/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/notes/mainapp/views.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -42,6 +42,7 @@
   "keyToString": {
     "ASKED_ADD_EXTERNAL_FILES": "true",
     "DefaultHtmlFileTemplate": "HTML File",
+    "Python.models.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "git-widget-placeholder": "master"
   }
@@ -116,7 +117,15 @@
       <option name="project" value="LOCAL" />
       <updated>1756388855990</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="доделал html шаблон регистрации">
+      <option name="closed" value="true" />
+      <created>1756398256364</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1756398256364</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -126,6 +135,7 @@
     <MESSAGE value="настроил представления" />
     <MESSAGE value="сделал простенький base.html, чуть изменил настройки." />
     <MESSAGE value="настроил html шаблоны, написал модели для базы данных" />
-    <option name="LAST_COMMIT_MESSAGE" value="настроил html шаблоны, написал модели для базы данных" />
+    <MESSAGE value="доделал html шаблон регистрации" />
+    <option name="LAST_COMMIT_MESSAGE" value="доделал html шаблон регистрации" />
   </component>
 </project>

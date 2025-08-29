@@ -3,13 +3,20 @@ from django.contrib.auth.models import AbstractUser
 
 
 class User(AbstractUser):
-    first_name = models.CharField(max_length=50)
-    last_name = models.CharField(max_length=50)
-    email = models.EmailField()
+    pass
+
+    def create_user(self, username, first_name, second_name, email, password):
+        self.username = username
+        self.first_name = first_name
+        self.last_name = second_name
+        self.email = email
+        self.set_password(password)
+        self.save()
+
+
 
 
 class Note(models.Model):
     Text = models.TextField()
     User = models.ForeignKey(User, on_delete=models.CASCADE)
-
 

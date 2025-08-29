@@ -123,15 +123,17 @@
         <form method="POST" action="">
             {% csrf_token %}
             <br><br>
-            <label for="login" style="width: 100%">Никнейм: <input type="text" id="login"></label>
+            <label for="login" style="width: 100%">Никнейм: <input type="text" name="username" id="login"></label>
             <br><br>
-            <label for="first_name">Имя: <input type="text" id="first_name"></label>
+            <label for="first_name">Имя: <input type="text" name="first_name" id="first_name"></label>
             <br><br>
-            <label for="second_name">Фамилия: <input type="text" id="second_name"></label>
+            <label for="second_name">Фамилия: <input type="text" name="second_name" id="second_name"></label>
             <br><br>
-            <label for="pass">Пароль: <input type="password" id="pass"></label>
+            <label for="email">Email: <input type="email" name="email" id="email"></label>
             <br><br>
-            <label for="second_pass">Подтвердите пароль: <input type="password" id="second_pass"></label>
+            <label for="pass">Пароль: <input type="password" name="password" id="pass"></label>
+            <br><br>
+            <label for="second_pass">Подтвердите пароль: <input type="password" name="password2" id="second_pass"></label>
             <br><br>
             <input type="submit" value="Отправить">
         </form>
