@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block title %} Заметки {% endblock %}
+
+{% block content %}
+{% for note in sp_notes %}
+    <p>
+        {{ note }}
+    </p>
+{% endfor %}
+
+{% endblock %}

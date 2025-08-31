@@ -5,7 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="bfa3c179-99ca-481c-89af-6fab7fa94e25" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/notes/mainapp/templates/addnote.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notes/mainapp/templates/notes.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/notes/mainapp/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/notes/mainapp/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/notes/mainapp/templates/base.html" beforeDir="false" afterPath="$PROJECT_DIR$/notes/mainapp/templates/base.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/notes/mainapp/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/notes/mainapp/views.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -34,15 +39,15 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_ADD_EXTERNAL_FILES": "true",
-    "DefaultHtmlFileTemplate": "HTML File",
-    "Python.models.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "master"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_ADD_EXTERNAL_FILES&quot;: &quot;true&quot;,
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;Python.models.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\andre\PycharmProjects\pythonProject2\notes\mainapp\templates" />
@@ -137,7 +142,15 @@
       <option name="project" value="LOCAL" />
       <updated>1756479080348</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="добавил logout">
+      <option name="closed" value="true" />
+      <created>1756480752194</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1756480752194</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -150,6 +163,7 @@
     <MESSAGE value="доделал html шаблон регистрации" />
     <MESSAGE value="сделал миграции, пробные базы данных, впоследстии они будут удалены и созданы чистые, также завершил форму регистрации, написал для нее логику" />
     <MESSAGE value="сделал html шаблон для логина, сделал для него логику" />
-    <option name="LAST_COMMIT_MESSAGE" value="сделал html шаблон для логина, сделал для него логику" />
+    <MESSAGE value="добавил logout" />
+    <option name="LAST_COMMIT_MESSAGE" value="добавил logout" />
   </component>
 </project>

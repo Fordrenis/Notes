@@ -24,7 +24,7 @@ def registration_page(request):
         else:
             new_user = models.User()
             new_user.create_user(username=username, first_name=first_name, second_name=second_name, email=email, password=password1)
-            return HttpResponseRedirect('notes/')
+            return HttpResponseRedirect('login')
     return render(request, 'registration.html')
 
 
@@ -36,7 +36,7 @@ def login_page(request):
             if user is None:
                 return HttpResponse("<h3>Пользователь с таким логином и паролем не найден</h3>")
             login(request, user)
-            return HttpResponseRedirect('notes/')
+            return HttpResponseRedirect('notes')
         except KeyError:
             return HttpResponse("<h3>Заполните все поля</h3>")
     return render(request, 'login.html')
@@ -44,18 +44,26 @@ def login_page(request):
 
 def logout_function(request):
     logout(request)
-    return HttpResponseRedirect("notes/")
+    return HttpResponseRedirect("notes")
 
 
 def notes_page(request):
     if request.user.is_authenticated:
-        return render(request, 'notes.html')
+        sp_notes = models.Note.objects.filter(User_id=request.user).values()
+        sp_notes = [x['Text'] for x in sp_notes]
+        return render(request, 'notes.html', {'sp_notes': sp_notes})
     else:
-        pass
+        return HttpResponseRedirect('reg')
 
 
 def addnotes_page(request):
-    if request.user.is_authenticated:
-        return render(request, 'addnote.html')
-    else:
-        pass
+    if request.method == 'GET':
+        if request.user.is_authenticated:
+            return render(request, 'addnote.html')
+        else:
+            return HttpResponseRedirect('reg')
+    elif request.method == 'POST':
+        data = request.POST
+        text = data.get('note-text')
+        request.user.create_note(text)
+        return HttpResponseRedirect('notes')

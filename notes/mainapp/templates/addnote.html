@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block title %} Добавить заметку {% endblock %}
+
+{% block content %}
+<div class="bigdiv">
+    <form method="POST" action="">
+        {% csrf_token %}
+        <br><br>
+        <input type="text" name="note-text" class="binput">
+        <br><br>
+        <input type="submit" value="Отправить">
+    </form>
+</div>
+{% endblock %}

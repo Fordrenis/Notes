@@ -13,6 +13,12 @@ class User(AbstractUser):
         self.set_password(password)
         self.save()
 
+    def create_note(self, text):
+        note = Note()
+        note.Text = text
+        note.User = self
+        note.save()
+
 
 
 
